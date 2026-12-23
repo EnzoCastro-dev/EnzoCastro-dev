@@ -4,7 +4,15 @@ Desenvolvedor de software em Uberlândia, MG. Trabalho com **integrações de ER
 
 No dia a dia, desenvolvo e mantenho RPAs bancários em produção, integro sistemas e investigo falhas. Já trabalhei com meios de pagamento, sistemas corporativos e cálculo da Reforma Tributária. Curso Engenharia da Computação na UNA.
 
-## Projetos
+## Destaque: [Nightshift](https://github.com/EnzoCastro-dev/nightshift)
+
+Agentes de IA de plantão em uma loja simulada. Eles reproduzem o incidente, acham a causa, testam a correção e abrem um pull request para uma pessoa aprovar.
+
+[![Tela do Nightshift com uma correção esperando aprovação](https://raw.githubusercontent.com/EnzoCastro-dev/nightshift/main/docs/war-room.png)](https://github.com/EnzoCastro-dev/nightshift)
+
+Python, PydanticAI, LangChain, NestJS, Next.js, Kafka, RabbitMQ, Kong e Docker.
+
+## Outros projetos
 
 | Projeto | O que resolve | Tecnologias |
 |---|---|---|
@@ -19,7 +27,8 @@ No dia a dia, desenvolvo e mantenho RPAs bancários em produção, integro siste
 - **Automação:** Selenium, Playwright, RPA
 - **Dados:** PostgreSQL, MySQL, Redis, Pandas
 - **Frontend:** React, Next.js, React Native
-- **IA aplicada:** RAG, function calling, MCP
+- **IA aplicada:** agentes, RAG, function calling, MCP, PydanticAI, LangChain
+- **Mensageria:** Kafka, RabbitMQ
 - **Ferramentas:** Docker, Git, Pytest, Jest, Swagger
 
 ## Agora
